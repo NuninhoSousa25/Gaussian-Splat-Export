@@ -1,0 +1,30 @@
+schema_version = "1.0.0"
+
+id = "gaussian_splat_export"
+version = "1.1.1"
+name = "Gaussian Splat Export"
+tagline = "Export edited Gaussian splats to PLY and SOG, import SOG"
+maintainer = "Nuno Sousa <nunombsousa25@gmail.com>"
+type = "add-on"
+website = "https://nuno-sousa.com/"
+
+tags = ["Import-Export"]
+
+blender_version_min = "5.3.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Nuno Sousa",
+]
+
+[permissions]
+files = "Import and export Gaussian splat files"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+]

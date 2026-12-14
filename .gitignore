@@ -1,0 +1,10 @@
+# Public repository: only the extension source, its tests and these files.
+# Scans, test exports, renders, store images and built zips stay local.
+/*
+!/src/
+!/tests/
+!/README.md
+!/LICENSE
+!/.gitignore
+__pycache__/
+*.pyc
